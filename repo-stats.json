@@ -34,20 +34,15 @@
     "milestones": []
   },
   "BuzzMaster": {
-    "releases": 80,
+    "releases": 81,
     "milestones": [
       "vX.0.x — DNS & Réseau Captif",
       "vx.x.x — Scoring Avancé MEMORY",
-      "v14.0 — Jeu PYRAMIDE",
-      "v13.1.1 — corrections"
+      "v14.0 — Jeu PYRAMIDE"
     ]
   },
   "Emby_BookMeta": {
     "releases": 2,
-    "milestones": []
-  },
-  "CheckNetwork-Playbook": {
-    "releases": 0,
     "milestones": []
   },
   "Ansible-SecAgent": {
@@ -62,14 +57,6 @@
     "releases": 4,
     "milestones": []
   },
-  "Generic-Operator": {
-    "releases": 0,
-    "milestones": []
-  },
-  "Emby_PlaySync": {
-    "releases": 5,
-    "milestones": []
-  },
   "Claude-Launcher": {
     "releases": 83,
     "milestones": [
@@ -78,8 +65,20 @@
       "v7.1.0 — Espace par utilisateur et backends de l'utilisateur"
     ]
   },
+  "Generic-Operator": {
+    "releases": 0,
+    "milestones": []
+  },
+  "Emby_PlaySync": {
+    "releases": 5,
+    "milestones": []
+  },
+  "CheckNetwork-Playbook": {
+    "releases": 0,
+    "milestones": []
+  },
   "claude_project_template": {
-    "releases": 234,
+    "releases": 235,
     "milestones": []
   }
 }
