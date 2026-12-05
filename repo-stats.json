@@ -21,12 +21,16 @@
     "releases": 41,
     "milestones": []
   },
-  "Media_FS": {
-    "releases": 5,
-    "milestones": []
-  },
   "Emby_Badges": {
     "releases": 9,
+    "milestones": []
+  },
+  "openshift-course": {
+    "releases": 3,
+    "milestones": []
+  },
+  "Media_FS": {
+    "releases": 5,
     "milestones": []
   },
   "Ansible-SecAgent": {
@@ -36,10 +40,6 @@
       "v3.0.8",
       "v3.0.6 — Événements de relais et de routage (hooks)"
     ]
-  },
-  "openshift-course": {
-    "releases": 3,
-    "milestones": []
   },
   "Emby_BookMeta": {
     "releases": 2,
