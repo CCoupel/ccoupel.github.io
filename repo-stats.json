@@ -33,21 +33,9 @@
     "releases": 9,
     "milestones": []
   },
-  "Emby_BookMeta": {
-    "releases": 2,
-    "milestones": []
-  },
   "CheckNetwork-Playbook": {
     "releases": 0,
     "milestones": []
-  },
-  "BuzzMaster": {
-    "releases": 81,
-    "milestones": [
-      "vX.0.x — DNS & Réseau Captif",
-      "vx.x.x — Scoring Avancé MEMORY",
-      "v14.0 — Jeu PYRAMIDE"
-    ]
   },
   "Claude-Launcher": {
     "releases": 84,
@@ -58,6 +46,18 @@
       "v7.1.1 — Validations pods neufs et finitions"
     ]
   },
+  "BuzzMaster": {
+    "releases": 81,
+    "milestones": [
+      "vX.0.x — DNS & Réseau Captif",
+      "vx.x.x — Scoring Avancé MEMORY",
+      "v14.0 — Jeu PYRAMIDE"
+    ]
+  },
+  "ansible-training": {
+    "releases": 4,
+    "milestones": []
+  },
   "Ansible-SecAgent": {
     "releases": 4,
     "milestones": [
@@ -66,8 +66,8 @@
       "v3.0.6 — Événements de relais et de routage (hooks)"
     ]
   },
-  "ansible-training": {
-    "releases": 4,
+  "Emby_BookMeta": {
+    "releases": 2,
     "milestones": []
   },
   "Generic-Operator": {
