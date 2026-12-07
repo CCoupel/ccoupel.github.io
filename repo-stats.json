@@ -21,12 +21,12 @@
     "releases": 41,
     "milestones": []
   },
-  "openshift-course": {
-    "releases": 3,
-    "milestones": []
-  },
   "Media_FS": {
     "releases": 5,
+    "milestones": []
+  },
+  "openshift-course": {
+    "releases": 3,
     "milestones": []
   },
   "CheckNetwork-Playbook": {
