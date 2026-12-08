@@ -33,20 +33,24 @@
     "releases": 9,
     "milestones": []
   },
-  "BuzzMaster": {
-    "releases": 81,
-    "milestones": [
-      "vX.0.x — DNS & Réseau Captif",
-      "vx.x.x — Scoring Avancé MEMORY",
-      "v14.0 — Jeu PYRAMIDE"
-    ]
-  },
   "Ansible-SecAgent": {
     "releases": 4,
     "milestones": [
       "v3.0.7",
       "v3.0.8",
       "v3.0.6 — Événements de relais et de routage (hooks)"
+    ]
+  },
+  "Emby_BookMeta": {
+    "releases": 2,
+    "milestones": []
+  },
+  "BuzzMaster": {
+    "releases": 81,
+    "milestones": [
+      "vX.0.x — DNS & Réseau Captif",
+      "vx.x.x — Scoring Avancé MEMORY",
+      "v14.0 — Jeu PYRAMIDE"
     ]
   },
   "Claude-Launcher": {
@@ -58,8 +62,8 @@
       "v7.2.0 — Conteneur compagnon de fichiers"
     ]
   },
-  "Emby_BookMeta": {
-    "releases": 2,
+  "CheckNetwork-Playbook": {
+    "releases": 0,
     "milestones": []
   },
   "Generic-Operator": {
@@ -70,16 +74,12 @@
     "releases": 5,
     "milestones": []
   },
-  "CheckNetwork-Playbook": {
-    "releases": 0,
+  "ansible-training": {
+    "releases": 4,
     "milestones": []
   },
   "claude_project_template": {
     "releases": 245,
-    "milestones": []
-  },
-  "ansible-training": {
-    "releases": 4,
     "milestones": []
   }
 }
