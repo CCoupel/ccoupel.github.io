@@ -29,20 +29,21 @@
     "releases": 5,
     "milestones": []
   },
-  "Emby_Badges": {
-    "releases": 9,
-    "milestones": []
-  },
   "Emby_BookMeta": {
     "releases": 2,
     "milestones": []
   },
-  "Ansible-SecAgent": {
-    "releases": 4,
+  "Emby_Badges": {
+    "releases": 9,
+    "milestones": []
+  },
+  "Claude-Launcher": {
+    "releases": 85,
     "milestones": [
-      "v3.0.7",
-      "v3.0.8",
-      "v3.0.6 — Événements de relais et de routage (hooks)"
+      "v8.2.0 — Partage de projets",
+      "v8.0.0 — Règle unique et isolation par identité (parité v6)",
+      "v8.1.0 — Comptes, inscription et limites",
+      "v7.2.0 — Conteneur compagnon de fichiers"
     ]
   },
   "BuzzMaster": {
@@ -53,13 +54,12 @@
       "v14.0 — Jeu PYRAMIDE"
     ]
   },
-  "Claude-Launcher": {
-    "releases": 85,
+  "Ansible-SecAgent": {
+    "releases": 4,
     "milestones": [
-      "v8.2.0 — Partage de projets",
-      "v8.0.0 — Règle unique et isolation par identité (parité v6)",
-      "v8.1.0 — Comptes, inscription et limites",
-      "v7.2.0 — Conteneur compagnon de fichiers"
+      "v3.0.7",
+      "v3.0.8",
+      "v3.0.6 — Événements de relais et de routage (hooks)"
     ]
   },
   "CheckNetwork-Playbook": {
@@ -74,12 +74,12 @@
     "releases": 5,
     "milestones": []
   },
-  "ansible-training": {
-    "releases": 4,
-    "milestones": []
-  },
   "claude_project_template": {
     "releases": 245,
+    "milestones": []
+  },
+  "ansible-training": {
+    "releases": 4,
     "milestones": []
   }
 }
