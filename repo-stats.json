@@ -17,33 +17,24 @@
       "v2.2 - Workflow Objets"
     ]
   },
-  "automation-factory": {
-    "releases": 41,
+  "Media_FS": {
+    "releases": 5,
     "milestones": []
   },
   "openshift-course": {
     "releases": 3,
     "milestones": []
   },
-  "Media_FS": {
-    "releases": 5,
-    "milestones": []
-  },
-  "Emby_BookMeta": {
-    "releases": 2,
-    "milestones": []
-  },
-  "Emby_Badges": {
-    "releases": 9,
+  "automation-factory": {
+    "releases": 41,
     "milestones": []
   },
   "Claude-Launcher": {
-    "releases": 85,
+    "releases": 86,
     "milestones": [
       "v8.2.0 — Partage de projets",
-      "v8.0.0 — Règle unique et isolation par identité (parité v6)",
       "v8.1.0 — Comptes, inscription et limites",
-      "v7.2.0 — Conteneur compagnon de fichiers"
+      "v8.0.0 — Règle unique et isolation par identité (parité v6)"
     ]
   },
   "BuzzMaster": {
@@ -53,6 +44,14 @@
       "vx.x.x — Scoring Avancé MEMORY",
       "v14.0 — Jeu PYRAMIDE"
     ]
+  },
+  "Emby_Badges": {
+    "releases": 9,
+    "milestones": []
+  },
+  "Emby_BookMeta": {
+    "releases": 2,
+    "milestones": []
   },
   "Ansible-SecAgent": {
     "releases": 4,
@@ -74,12 +73,12 @@
     "releases": 5,
     "milestones": []
   },
-  "claude_project_template": {
-    "releases": 245,
-    "milestones": []
-  },
   "ansible-training": {
     "releases": 4,
+    "milestones": []
+  },
+  "claude_project_template": {
+    "releases": 245,
     "milestones": []
   }
 }
