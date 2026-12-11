@@ -29,6 +29,10 @@
     "releases": 41,
     "milestones": []
   },
+  "Emby_Badges": {
+    "releases": 9,
+    "milestones": []
+  },
   "Claude-Launcher": {
     "releases": 86,
     "milestones": [
@@ -44,10 +48,6 @@
       "vx.x.x — Scoring Avancé MEMORY",
       "v14.0 — Jeu PYRAMIDE"
     ]
-  },
-  "Emby_Badges": {
-    "releases": 9,
-    "milestones": []
   },
   "Emby_BookMeta": {
     "releases": 2,
@@ -78,7 +78,7 @@
     "milestones": []
   },
   "claude_project_template": {
-    "releases": 245,
+    "releases": 246,
     "milestones": []
   }
 }
