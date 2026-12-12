@@ -46,12 +46,9 @@
     "milestones": [
       "vX.0.x — DNS & Réseau Captif",
       "vx.x.x — Scoring Avancé MEMORY",
-      "v14.0 — Jeu PYRAMIDE"
+      "v15.0 — Jeu PYRAMIDE",
+      "V14.0.0 - jeu INTRUS"
     ]
-  },
-  "Emby_BookMeta": {
-    "releases": 2,
-    "milestones": []
   },
   "Ansible-SecAgent": {
     "releases": 4,
@@ -61,8 +58,16 @@
       "v3.0.6 — Événements de relais et de routage (hooks)"
     ]
   },
+  "Emby_BookMeta": {
+    "releases": 2,
+    "milestones": []
+  },
   "CheckNetwork-Playbook": {
     "releases": 0,
+    "milestones": []
+  },
+  "claude_project_template": {
+    "releases": 246,
     "milestones": []
   },
   "Generic-Operator": {
@@ -75,10 +80,6 @@
   },
   "ansible-training": {
     "releases": 4,
-    "milestones": []
-  },
-  "claude_project_template": {
-    "releases": 246,
     "milestones": []
   }
 }
