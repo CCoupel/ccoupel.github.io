@@ -17,12 +17,12 @@
       "v2.2 - Workflow Objets"
     ]
   },
-  "openshift-course": {
-    "releases": 3,
-    "milestones": []
-  },
   "Media_FS": {
     "releases": 5,
+    "milestones": []
+  },
+  "openshift-course": {
+    "releases": 3,
     "milestones": []
   },
   "automation-factory": {
@@ -42,6 +42,17 @@
       "V14.0.0 - jeu INTRUS"
     ]
   },
+  "Emby_BookMeta": {
+    "releases": 2,
+    "milestones": []
+  },
+  "Claude-Launcher": {
+    "releases": 88,
+    "milestones": [
+      "v8.2.0 — Partage de projets",
+      "v8.1.1 — Réseaux privés par utilisateur"
+    ]
+  },
   "Ansible-SecAgent": {
     "releases": 4,
     "milestones": [
@@ -49,17 +60,6 @@
       "v3.0.8",
       "v3.0.6 — Événements de relais et de routage (hooks)"
     ]
-  },
-  "Claude-Launcher": {
-    "releases": 87,
-    "milestones": [
-      "v8.2.0 — Partage de projets",
-      "v8.1.0 — Comptes, inscription et limites"
-    ]
-  },
-  "Emby_BookMeta": {
-    "releases": 2,
-    "milestones": []
   },
   "CheckNetwork-Playbook": {
     "releases": 0,
