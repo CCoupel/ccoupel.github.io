@@ -17,13 +17,12 @@
       "v2.2 - Workflow Objets"
     ]
   },
-  "BuzzMaster": {
-    "releases": 81,
+  "Ansible-SecAgent": {
+    "releases": 4,
     "milestones": [
-      "vX.0.x — DNS & Réseau Captif",
-      "vx.x.x — Scoring Avancé MEMORY",
-      "v15.0 — Jeu PYRAMIDE",
-      "V14.0.0 - jeu INTRUS"
+      "v3.0.7",
+      "v3.0.8",
+      "v3.0.6 — Événements de relais et de routage (hooks)"
     ]
   },
   "openshift-course": {
@@ -34,25 +33,18 @@
     "releases": 5,
     "milestones": []
   },
-  "Ansible-SecAgent": {
-    "releases": 4,
-    "milestones": [
-      "v3.0.7",
-      "v3.0.8",
-      "v3.0.6 — Événements de relais et de routage (hooks)"
-    ]
-  },
-  "Emby_BookMeta": {
-    "releases": 2,
-    "milestones": []
-  },
-  "Emby_Badges": {
-    "releases": 9,
-    "milestones": []
-  },
   "automation-factory": {
     "releases": 41,
     "milestones": []
+  },
+  "BuzzMaster": {
+    "releases": 81,
+    "milestones": [
+      "vX.0.x — DNS & Réseau Captif",
+      "vx.x.x — Scoring Avancé MEMORY",
+      "v15.0 — Jeu PYRAMIDE",
+      "V14.0.0 - jeu INTRUS"
+    ]
   },
   "Claude-Launcher": {
     "releases": 91,
@@ -61,16 +53,24 @@
       "v8.2.1 — Correctifs prod 8.2.0 (cartes projet, jeton GitHub, backend host)"
     ]
   },
+  "Emby_Badges": {
+    "releases": 9,
+    "milestones": []
+  },
+  "Emby_BookMeta": {
+    "releases": 2,
+    "milestones": []
+  },
+  "CheckNetwork-Playbook": {
+    "releases": 0,
+    "milestones": []
+  },
   "Generic-Operator": {
     "releases": 0,
     "milestones": []
   },
   "Emby_PlaySync": {
     "releases": 5,
-    "milestones": []
-  },
-  "CheckNetwork-Playbook": {
-    "releases": 0,
     "milestones": []
   },
   "claude_project_template": {
