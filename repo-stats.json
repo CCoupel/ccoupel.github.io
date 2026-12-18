@@ -29,13 +29,24 @@
     "releases": 3,
     "milestones": []
   },
+  "automation-factory": {
+    "releases": 41,
+    "milestones": []
+  },
+  "Emby_BookMeta": {
+    "releases": 2,
+    "milestones": []
+  },
   "Media_FS": {
     "releases": 5,
     "milestones": []
   },
-  "automation-factory": {
-    "releases": 41,
-    "milestones": []
+  "Claude-Launcher": {
+    "releases": 91,
+    "milestones": [
+      "v8.3.0 — Partage de projets",
+      "v8.2.1 — Correctifs prod 8.2.0 (cartes projet, jeton GitHub, backend host)"
+    ]
   },
   "BuzzMaster": {
     "releases": 81,
@@ -46,19 +57,8 @@
       "V14.0.0 - jeu INTRUS"
     ]
   },
-  "Claude-Launcher": {
-    "releases": 91,
-    "milestones": [
-      "v8.3.0 — Partage de projets",
-      "v8.2.1 — Correctifs prod 8.2.0 (cartes projet, jeton GitHub, backend host)"
-    ]
-  },
   "Emby_Badges": {
     "releases": 9,
-    "milestones": []
-  },
-  "Emby_BookMeta": {
-    "releases": 2,
     "milestones": []
   },
   "CheckNetwork-Playbook": {
