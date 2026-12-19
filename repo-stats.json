@@ -21,14 +21,6 @@
     "releases": 9,
     "milestones": []
   },
-  "Ansible-SecAgent": {
-    "releases": 4,
-    "milestones": [
-      "v3.0.7",
-      "v3.0.8",
-      "v3.0.6 — Événements de relais et de routage (hooks)"
-    ]
-  },
   "openshift-course": {
     "releases": 3,
     "milestones": []
@@ -36,6 +28,14 @@
   "Media_FS": {
     "releases": 5,
     "milestones": []
+  },
+  "Ansible-SecAgent": {
+    "releases": 4,
+    "milestones": [
+      "v3.0.7",
+      "v3.0.8",
+      "v3.0.6 — Événements de relais et de routage (hooks)"
+    ]
   },
   "automation-factory": {
     "releases": 41,
@@ -58,10 +58,6 @@
     "releases": 0,
     "milestones": []
   },
-  "claude_project_template": {
-    "releases": 252,
-    "milestones": []
-  },
   "Generic-Operator": {
     "releases": 0,
     "milestones": []
@@ -70,11 +66,14 @@
     "releases": 5,
     "milestones": []
   },
+  "claude_project_template": {
+    "releases": 252,
+    "milestones": []
+  },
   "Claude-Launcher": {
-    "releases": 92,
+    "releases": 93,
     "milestones": [
-      "v8.3.0 — Partage de projets",
-      "v8.2.2"
+      "v8.3.0 — Partage de projets"
     ]
   },
   "ansible-training": {
