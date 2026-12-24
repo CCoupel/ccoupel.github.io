@@ -38,15 +38,15 @@
     "releases": 9,
     "milestones": []
   },
+  "Media_FS": {
+    "releases": 5,
+    "milestones": []
+  },
   "Generic-Operator": {
     "releases": 0,
     "milestones": []
   },
   "Emby_PlaySync": {
-    "releases": 5,
-    "milestones": []
-  },
-  "Media_FS": {
     "releases": 5,
     "milestones": []
   },
@@ -58,10 +58,6 @@
       "v3.0.6 — Événements de relais et de routage (hooks)"
     ]
   },
-  "claude_project_template": {
-    "releases": 253,
-    "milestones": []
-  },
   "Claude-Launcher": {
     "releases": 94,
     "milestones": [
@@ -72,6 +68,10 @@
   },
   "Emby_BookMeta": {
     "releases": 2,
+    "milestones": []
+  },
+  "claude_project_template": {
+    "releases": 253,
     "milestones": []
   },
   "ansible-training": {
