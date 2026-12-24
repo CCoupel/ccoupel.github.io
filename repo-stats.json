@@ -46,12 +46,16 @@
     "releases": 5,
     "milestones": []
   },
+  "Emby_BookMeta": {
+    "releases": 2,
+    "milestones": []
+  },
   "Media_FS": {
     "releases": 5,
     "milestones": []
   },
   "claude_project_template": {
-    "releases": 253,
+    "releases": 254,
     "milestones": []
   },
   "Ansible-SecAgent": {
@@ -65,13 +69,8 @@
   "Claude-Launcher": {
     "releases": 95,
     "milestones": [
-      "v8.4.0 — Partage de projets",
-      "v8.3.1"
+      "v8.4.0"
     ]
-  },
-  "Emby_BookMeta": {
-    "releases": 2,
-    "milestones": []
   },
   "ansible-training": {
     "releases": 4,
