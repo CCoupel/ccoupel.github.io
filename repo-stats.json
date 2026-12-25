@@ -56,14 +56,6 @@
     "releases": 5,
     "milestones": []
   },
-  "Ansible-SecAgent": {
-    "releases": 4,
-    "milestones": [
-      "v3.0.7",
-      "v3.0.8",
-      "v3.0.6 — Événements de relais et de routage (hooks)"
-    ]
-  },
   "claude_project_template": {
     "releases": 256,
     "milestones": []
@@ -72,12 +64,20 @@
     "releases": 2,
     "milestones": []
   },
-  "ansible-training": {
+  "Ansible-SecAgent": {
     "releases": 4,
-    "milestones": []
+    "milestones": [
+      "v3.0.7",
+      "v3.0.8",
+      "v3.0.6 — Événements de relais et de routage (hooks)"
+    ]
   },
   "CheckNetwork-Playbook": {
     "releases": 0,
+    "milestones": []
+  },
+  "ansible-training": {
+    "releases": 4,
     "milestones": []
   }
 }

@@ -9,9 +9,9 @@
   "Generic-Operator": null,
   "Emby_PlaySync": "v1.2.2",
   "Media_FS": "v1.1.2",
-  "Ansible-SecAgent": "v3.0.5",
   "claude_project_template": "v6.2.0",
   "Emby_BookMeta": "v1.0.0",
-  "ansible-training": "v1.0.0",
-  "CheckNetwork-Playbook": null
+  "Ansible-SecAgent": "v3.0.5",
+  "CheckNetwork-Playbook": null,
+  "ansible-training": "v1.0.0"
 }
