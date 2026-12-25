@@ -21,6 +21,10 @@
     "releases": 3,
     "milestones": []
   },
+  "automation-factory": {
+    "releases": 41,
+    "milestones": []
+  },
   "BuzzMaster": {
     "releases": 81,
     "milestones": [
@@ -30,13 +34,15 @@
       "V14.0.0 - jeu INTRUS"
     ]
   },
-  "automation-factory": {
-    "releases": 41,
+  "Emby_Badges": {
+    "releases": 9,
     "milestones": []
   },
-  "Media_FS": {
-    "releases": 5,
-    "milestones": []
+  "Claude-Launcher": {
+    "releases": 95,
+    "milestones": [
+      "v8.4.0"
+    ]
   },
   "Generic-Operator": {
     "releases": 0,
@@ -46,12 +52,8 @@
     "releases": 5,
     "milestones": []
   },
-  "Emby_Badges": {
-    "releases": 9,
-    "milestones": []
-  },
-  "Emby_BookMeta": {
-    "releases": 2,
+  "Media_FS": {
+    "releases": 5,
     "milestones": []
   },
   "Ansible-SecAgent": {
@@ -63,14 +65,12 @@
     ]
   },
   "claude_project_template": {
-    "releases": 254,
+    "releases": 256,
     "milestones": []
   },
-  "Claude-Launcher": {
-    "releases": 95,
-    "milestones": [
-      "v8.4.0"
-    ]
+  "Emby_BookMeta": {
+    "releases": 2,
+    "milestones": []
   },
   "ansible-training": {
     "releases": 4,
