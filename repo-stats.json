@@ -44,24 +44,20 @@
       "v8.4.0"
     ]
   },
-  "Generic-Operator": {
-    "releases": 0,
-    "milestones": []
-  },
-  "Emby_PlaySync": {
-    "releases": 5,
+  "claude_project_template": {
+    "releases": 256,
     "milestones": []
   },
   "Media_FS": {
     "releases": 5,
     "milestones": []
   },
-  "claude_project_template": {
-    "releases": 256,
+  "Generic-Operator": {
+    "releases": 0,
     "milestones": []
   },
-  "Emby_BookMeta": {
-    "releases": 2,
+  "Emby_PlaySync": {
+    "releases": 5,
     "milestones": []
   },
   "Ansible-SecAgent": {
@@ -71,6 +67,10 @@
       "v3.0.8",
       "v3.0.6 — Événements de relais et de routage (hooks)"
     ]
+  },
+  "Emby_BookMeta": {
+    "releases": 2,
+    "milestones": []
   },
   "CheckNetwork-Playbook": {
     "releases": 0,

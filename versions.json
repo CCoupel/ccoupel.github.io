@@ -6,12 +6,12 @@
   "BuzzMaster": "v13.1.1",
   "Emby_Badges": "v1.4.0",
   "Claude-Launcher": "v8.3.0",
+  "claude_project_template": "v6.2.0",
+  "Media_FS": "v1.1.2",
   "Generic-Operator": null,
   "Emby_PlaySync": "v1.2.2",
-  "Media_FS": "v1.1.2",
-  "claude_project_template": "v6.2.0",
-  "Emby_BookMeta": "v1.0.0",
   "Ansible-SecAgent": "v3.0.5",
+  "Emby_BookMeta": "v1.0.0",
   "CheckNetwork-Playbook": null,
   "ansible-training": "v1.0.0"
 }
