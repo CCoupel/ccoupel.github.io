@@ -44,10 +44,6 @@
       "v8.4.0"
     ]
   },
-  "claude_project_template": {
-    "releases": 256,
-    "milestones": []
-  },
   "Media_FS": {
     "releases": 5,
     "milestones": []
@@ -60,6 +56,14 @@
     "releases": 5,
     "milestones": []
   },
+  "claude_project_template": {
+    "releases": 256,
+    "milestones": []
+  },
+  "Emby_BookMeta": {
+    "releases": 2,
+    "milestones": []
+  },
   "Ansible-SecAgent": {
     "releases": 4,
     "milestones": [
@@ -67,10 +71,6 @@
       "v3.0.8",
       "v3.0.6 — Événements de relais et de routage (hooks)"
     ]
-  },
-  "Emby_BookMeta": {
-    "releases": 2,
-    "milestones": []
   },
   "CheckNetwork-Playbook": {
     "releases": 0,
