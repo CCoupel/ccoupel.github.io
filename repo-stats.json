@@ -25,23 +25,9 @@
     "releases": 3,
     "milestones": []
   },
-  "Emby_Badges": {
-    "releases": 9,
-    "milestones": []
-  },
-  "Generic-Operator": {
-    "releases": 0,
-    "milestones": []
-  },
-  "Emby_PlaySync": {
-    "releases": 5,
-    "milestones": []
-  },
   "Claude-Launcher": {
-    "releases": 95,
-    "milestones": [
-      "v8.4.0"
-    ]
+    "releases": 96,
+    "milestones": []
   },
   "BuzzMaster": {
     "releases": 81,
@@ -51,6 +37,18 @@
       "v15.0 — Jeu PYRAMIDE",
       "V14.0.0 - jeu INTRUS"
     ]
+  },
+  "Generic-Operator": {
+    "releases": 0,
+    "milestones": []
+  },
+  "Emby_PlaySync": {
+    "releases": 5,
+    "milestones": []
+  },
+  "Emby_Badges": {
+    "releases": 9,
+    "milestones": []
   },
   "claude_project_template": {
     "releases": 256,
