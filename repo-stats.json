@@ -29,6 +29,10 @@
     "releases": 96,
     "milestones": []
   },
+  "Emby_Badges": {
+    "releases": 9,
+    "milestones": []
+  },
   "BuzzMaster": {
     "releases": 81,
     "milestones": [
@@ -46,20 +50,16 @@
     "releases": 5,
     "milestones": []
   },
-  "Emby_Badges": {
-    "releases": 9,
-    "milestones": []
-  },
-  "claude_project_template": {
-    "releases": 256,
-    "milestones": []
-  },
   "Emby_BookMeta": {
     "releases": 2,
     "milestones": []
   },
   "Media_FS": {
     "releases": 5,
+    "milestones": []
+  },
+  "claude_project_template": {
+    "releases": 256,
     "milestones": []
   },
   "Ansible-SecAgent": {
