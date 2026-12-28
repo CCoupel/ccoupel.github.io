@@ -25,10 +25,6 @@
     "releases": 3,
     "milestones": []
   },
-  "Claude-Launcher": {
-    "releases": 96,
-    "milestones": []
-  },
   "Emby_Badges": {
     "releases": 9,
     "milestones": []
@@ -42,6 +38,10 @@
       "V14.0.0 - jeu INTRUS"
     ]
   },
+  "Claude-Launcher": {
+    "releases": 96,
+    "milestones": []
+  },
   "Generic-Operator": {
     "releases": 0,
     "milestones": []
@@ -50,16 +50,16 @@
     "releases": 5,
     "milestones": []
   },
-  "Emby_BookMeta": {
-    "releases": 2,
+  "claude_project_template": {
+    "releases": 256,
     "milestones": []
   },
   "Media_FS": {
     "releases": 5,
     "milestones": []
   },
-  "claude_project_template": {
-    "releases": 256,
+  "Emby_BookMeta": {
+    "releases": 2,
     "milestones": []
   },
   "Ansible-SecAgent": {
@@ -70,12 +70,12 @@
       "v3.0.6 — Événements de relais et de routage (hooks)"
     ]
   },
-  "ansible-training": {
-    "releases": 4,
-    "milestones": []
-  },
   "CheckNetwork-Playbook": {
     "releases": 0,
+    "milestones": []
+  },
+  "ansible-training": {
+    "releases": 4,
     "milestones": []
   }
 }
