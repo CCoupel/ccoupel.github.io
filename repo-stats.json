@@ -21,6 +21,15 @@
     "releases": 3,
     "milestones": []
   },
+  "BuzzMaster": {
+    "releases": 81,
+    "milestones": [
+      "vX.0.x — DNS & Réseau Captif",
+      "vx.x.x — Scoring Avancé MEMORY",
+      "v15.0 — Jeu PYRAMIDE",
+      "V14.0.0 - jeu INTRUS"
+    ]
+  },
   "Emby_Badges": {
     "releases": 9,
     "milestones": []
@@ -45,17 +54,16 @@
     "releases": 258,
     "milestones": []
   },
-  "BuzzMaster": {
-    "releases": 81,
-    "milestones": [
-      "vX.0.x — DNS & Réseau Captif",
-      "vx.x.x — Scoring Avancé MEMORY",
-      "v15.0 — Jeu PYRAMIDE",
-      "V14.0.0 - jeu INTRUS"
-    ]
-  },
   "Media_FS": {
     "releases": 5,
+    "milestones": []
+  },
+  "Emby_BookMeta": {
+    "releases": 2,
+    "milestones": []
+  },
+  "ansible-training": {
+    "releases": 4,
     "milestones": []
   },
   "Ansible-SecAgent": {
@@ -65,14 +73,6 @@
       "v3.0.8",
       "v3.0.6 — Événements de relais et de routage (hooks)"
     ]
-  },
-  "Emby_BookMeta": {
-    "releases": 2,
-    "milestones": []
-  },
-  "ansible-training": {
-    "releases": 4,
-    "milestones": []
   },
   "CheckNetwork-Playbook": {
     "releases": 0,
