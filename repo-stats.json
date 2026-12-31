@@ -42,10 +42,6 @@
     "releases": 41,
     "milestones": []
   },
-  "Claude-Launcher": {
-    "releases": 97,
-    "milestones": []
-  },
   "Generic-Operator": {
     "releases": 0,
     "milestones": []
@@ -54,16 +50,12 @@
     "releases": 5,
     "milestones": []
   },
+  "Claude-Launcher": {
+    "releases": 97,
+    "milestones": []
+  },
   "claude_project_template": {
     "releases": 258,
-    "milestones": []
-  },
-  "Emby_BookMeta": {
-    "releases": 2,
-    "milestones": []
-  },
-  "ansible-training": {
-    "releases": 4,
     "milestones": []
   },
   "Ansible-SecAgent": {
@@ -73,6 +65,14 @@
       "v3.0.8",
       "v3.0.6 — Événements de relais et de routage (hooks)"
     ]
+  },
+  "Emby_BookMeta": {
+    "releases": 2,
+    "milestones": []
+  },
+  "ansible-training": {
+    "releases": 4,
+    "milestones": []
   },
   "CheckNetwork-Playbook": {
     "releases": 0,

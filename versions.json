@@ -6,12 +6,12 @@
   "BuzzMaster": "v13.1.1",
   "Media_FS": "v1.1.2",
   "automation-factory": "v2.4.4",
-  "Claude-Launcher": "v8.5.0",
   "Generic-Operator": null,
   "Emby_PlaySync": "v1.2.2",
+  "Claude-Launcher": "v8.5.0",
   "claude_project_template": "v6.3.0",
+  "Ansible-SecAgent": "v3.0.5",
   "Emby_BookMeta": "v1.0.0",
   "ansible-training": "v1.0.0",
-  "Ansible-SecAgent": "v3.0.5",
   "CheckNetwork-Playbook": null
 }
