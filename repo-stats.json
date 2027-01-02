@@ -34,6 +34,10 @@
     "releases": 3,
     "milestones": []
   },
+  "Media_FS": {
+    "releases": 5,
+    "milestones": []
+  },
   "Generic-Operator": {
     "releases": 0,
     "milestones": []
@@ -42,16 +46,12 @@
     "releases": 5,
     "milestones": []
   },
-  "Media_FS": {
-    "releases": 5,
+  "Claude-Launcher": {
+    "releases": 97,
     "milestones": []
   },
   "automation-factory": {
     "releases": 41,
-    "milestones": []
-  },
-  "Claude-Launcher": {
-    "releases": 97,
     "milestones": []
   },
   "claude_project_template": {
